@@ -87,16 +87,15 @@ En cada lenguaje el handler se define de forma diferente, para mayor informació
 
 * En la sección de Código de la función (Function Code) pegue el siguiente código en Nodejs:
 ```javascript
-exports.handler = (event, context, callback) => {
-    console.log("Probando mi primera función lambda");
-    callback(null, 'Hello World!');
+exports.handler = async (event) => {
+    console.log(event);
+    // TODO implement
+    const response = {
+        statusCode: 200,
+        body: JSON.stringify('Hello from Lambda!'),
+    };
+    return response;
 };
-```
-* Y en Python
-```python
-def lambda_handler(event, context):
-    print ('Probando mi primera función lambda')
-    return 'Hello world'
 ```
 
 * Guarde los cambios. El resultado deber ser similar al que se presenta a continuación:
