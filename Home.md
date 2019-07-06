@@ -50,8 +50,8 @@ Con el conocimiento adquirido en la primera parte del taller, usted debe impleme
 
 El desarrollo de este taller es individual. Usted debe:
 
-1. Crear un repositorio de entrega de su código utilizando el siguiente link [github classroom](https://classroom.github.com/a/byqFnr6c)
-2. Subir a la raíz del repositorio (sin estructura de carpetas) el código implementado en este taller. Los archivos de entrega son:
+1. Enviar un documento con capturas de pantallas del paso a paso del proceso realizado en el taller.
+2. Enviar el enlace al reposotorio de código implementado en este taller o el código en archivos zip. Los archivos de entrega son:
    * Archivo de código de la función TicketFunction.
    * Archivo de código de la función AccountingFunction
    * Archivo de código de la función BatchFunction
