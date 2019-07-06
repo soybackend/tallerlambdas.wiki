@@ -5,5 +5,4 @@
 3. [Hands On](https://github.com/soybackend/tallerlambdas/wiki/Hands-On)
    - [Ticket Service](https://github.com/soybackend/tallerlambdas/wiki/Ticket-Service)
    - [Accounting Service](https://github.com/soybackend/tallerlambdas/wiki/Accounting-Service)
-   - [Batch Service](https://github.com/soybackend/tallerlambdas/wiki/Batch-Service)
-4. [AWS CLI](https://github.com/soybackend/tallerlambdas/wiki/AWS-CLI)        
+   - [Batch Service](https://github.com/soybackend/tallerlambdas/wiki/Batch-Service)        
