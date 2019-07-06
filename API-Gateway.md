@@ -48,54 +48,7 @@ El modelo de ejecución de nuestra implementación es el siguiente: Cuando un cl
 
 ![Paso1.14](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello14.JPG)
 
-* Como puede observar se presenta un error en la respuesta de la función. El problema radica en que dada la configuración de nuestro API este no procesa adecuadamente las respuestas HTTP de nuestra función; Nuestra función procesa el evento correctamente, sin embargo, al ejecutar la función callback el API Gateway no comprende la respuesta. Modificaremos el código de nuestra función para que pueda procesar una respuesta HTTP. Copie y pegue el código que se presenta a continuación en la sección de **Function Code**. Revise el código y comprenda su funcionamiento, este será la base para la siguiente parte del taller.
-
-```javascript
-console.log('Hello World function');
-
-exports.handler = function(event, context, callback){
-    switch (event.httpMethod) {
-        case 'GET':
-            callback(null, {
-                  statusCode: 200,
-                  headers: { "Content-Type": "application/json" },
-                  body: JSON.stringify({"resp":"Hello, World!"})
-            });
-            break;       
-        default:
-            callback(null, {
-                  statusCode: 400,
-                  headers: { "Content-Type": "application/json" },
-                  body: JSON.stringify({"resp":`Unsupported method "${event.httpMethod}"`})
-            });
-    }
-   
-};
-```
-* En python 2.7
-```python
-import json
-
-def lambda_handler(event, context):
- operation = event['httpMethod']
- if operation == 'GET':
-  return {
-  'statusCode': '200',
-  'body': json.dumps({"resp":"Hello, World!"}),
-  'headers': {
-     'Content-Type': 'application/json',
-     },
-   }
- else:
-  return {
-  'statusCode': '200',
-  'body': json.dumps({"resp":"Unsupported method "+ operation }),
-  'headers': {
-    'Content-Type': 'application/json',
-     },
-  }
-```
-* Si realiza nuevamente la solicitud por medio de su navegador se debe presentar un mensaje como el que se presenta a continuación:
+* Si realiza la solicitud por medio de su navegador se debe presentar un mensaje como el que se presenta a continuación:
 
 ![Paso1.21](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello21.JPG)
 
