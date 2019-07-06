@@ -20,7 +20,7 @@ Postman es una herramienta que facilita el desarrollo, documentación y pruebas 
 
 ## Entregables
 
-El desarrollo de este taller es individual. Usted debe:
+El desarrollo de este taller es grupal. Usted debe:
 
 1. Enviar un documento con capturas de pantallas del paso a paso del proceso realizado en el taller.
 2. Enviar el enlace al reposotorio de código implementado en este taller o el código en archivos zip. Los archivos de entrega son:
