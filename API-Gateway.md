@@ -47,10 +47,4 @@ El modelo de ejecución de nuestra implementación es el siguiente: Cuando un cl
 
 ![Paso1.21](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello21.JPG)
 
-* Modifique la prueba de la función por el siguiente documento y pruebe nuevamente.
-```
-{
-  "httpMethod": "GET"
-}
-```
 Si terminó esta sección correctamente, ya tiene los conocimientos básicos para implementar una aplicación con microservicios. Realice la [segunda parte del taller](https://github.com/soybackend/tallerlambdas/wiki/Hands-On) en el lenguaje que usted prefiera.
