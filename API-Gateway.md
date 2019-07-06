@@ -43,11 +43,6 @@ El modelo de ejecución de nuestra implementación es el siguiente: Cuando un cl
 ![Paso1.13](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello13.JPG)
 
 ## Probando la función 
-
-* Ejecute la prueba configurada anteriormente y verifique el acceso al servicio por medio de su navegador. 
-
-![Paso1.14](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello14.JPG)
-
 * Si realiza la solicitud por medio de su navegador se debe presentar un mensaje como el que se presenta a continuación:
 
 ![Paso1.21](https://github.com/soybackend/tallerlambdas/blob/master/Step1/Hello21.JPG)
