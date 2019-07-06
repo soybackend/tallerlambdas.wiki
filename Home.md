@@ -48,8 +48,12 @@ Con el conocimiento adquirido en la primera parte del taller, usted debe impleme
 
 # Entregables
 
-El desarrollo de este taller es individual. Usted debe:
+El desarrollo de este taller es grupal. Usted debe:
 
+## Para el Paso 1
+1. Enviar un documento con capturas de pantallas del paso a paso del proceso realizado en el taller.
+
+## Para el Paso 2
 1. Enviar un documento con capturas de pantallas del paso a paso del proceso realizado en el taller.
 2. Enviar el enlace al reposotorio de código implementado en este taller o el código en archivos zip. Los archivos de entrega son:
    * Archivo de código de la función TicketFunction.
@@ -57,7 +61,7 @@ El desarrollo de este taller es individual. Usted debe:
    * Archivo de código de la función BatchFunction
    * Archivo json para la configuración de políticas de la función TicketFunction y AccountingFunction
    * Archivo json para la configuración de políticas de la función BatchFunction
-3. No olvide modificar el archivo README
+
 
 # Referencias
 
